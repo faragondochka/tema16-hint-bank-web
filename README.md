@@ -42,20 +42,20 @@ https://faragondochka.github.io/tema16-hint-bank-api/
 
 ## Docker-образ сервера
 
-`ghcr.io/faragondochka/tema16-hint-bank-api:latest`
+`ghcr.io/faragondochka/tema16-hint-bank-py:latest`
 
 ## Инструкция по запуску
 
 ### 1. Скачивание Docker-образа
 
 ```bash
-docker pull ghcr.io/faragondochka/tema16-hint-bank-api:latest
+docker pull ghcr.io/faragondochka/tema16-hint-bank-py:latest
 ```
 
 ### 2. Запуск сервера
 
 ```bash
-docker run -d --name tema16-hint-bank -p 127.0.0.1:3000:3000 ghcr.io/faragondochka/tema16-hint-bank-api:latest
+docker run -d --name tema16-hint-bank -p 127.0.0.1:3000:3000 ghcr.io/faragondochka/tema16-hint-bank-py:latest
 ```
 
 ### 3. Открытие интерфейса
